@@ -1,0 +1,6 @@
+/target/
+/fuzz/target/
+*.qoi
+*.png.converted
+tests/images/
+bench/images/
