@@ -6,9 +6,9 @@ use crate::types::*;
 /// # Arguments
 /// - `data`     — The complete QOI file as a byte slice: header + chunks + 8-byte padding.
 /// - `channels` — Output channel override:
-///                `0` = use channel count from the file header,
-///                `3` = force RGB output,
-///                `4` = force RGBA output.
+///   `0` = use channel count from the file header,
+///   `3` = force RGB output,
+///   `4` = force RGBA output.
 ///
 /// # Returns
 /// `Ok((Vec<u8>, QoiDesc))` — raw pixel bytes and the descriptor parsed from the header.
@@ -48,7 +48,7 @@ pub fn decode(data: &[u8], channels: u8) -> Result<(Vec<u8>, QoiDesc), QoiError>
     if magic != QOI_MAGIC {
         return Err(QoiError::InvalidMagic);
     }
-    if file_channels < 3 || file_channels > 4 {
+    if !(3..=4).contains(&file_channels){
         return Err(QoiError::InvalidChannels);
     }
     if file_colorspace > 1 {

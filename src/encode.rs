@@ -5,7 +5,7 @@ use crate::types::*;
 ///
 /// # Arguments
 /// - `pixels`  — Raw pixel bytes, row-major, top-to-bottom.
-///               Length must be at least `width × height × channels`.
+///   Length must be at least `width × height × channels`.
 /// - `desc`    — Image descriptor (width, height, channels, colorspace).
 ///
 /// # Returns
