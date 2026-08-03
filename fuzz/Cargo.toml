@@ -1,0 +1,26 @@
+[package]
+name = "qoi-fuzz"
+version = "0.0.1"
+publish = false
+edition = "2021"
+
+# NOTE: We do NOT set cargo-fuzz = true here because we are using a
+# standalone proptest-style fuzzer instead of libFuzzer. libFuzzer requires
+# DLLs that are unavailable in MINGW64/Git Bash on Windows (STATUS_DLL_NOT_FOUND).
+# This harness is portable: it runs on Linux, macOS, and Windows with zero
+# extra toolchain requirements.
+
+[dependencies.qoi]
+path = ".."
+
+[[bin]]
+name = "fuzz_decode"
+path = "fuzz_targets/fuzz_decode.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "fuzz_roundtrip"
+path = "fuzz_targets/fuzz_roundtrip.rs"
+test = false
+doc = false
