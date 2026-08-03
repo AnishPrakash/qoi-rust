@@ -1,0 +1,19 @@
+{
+  "runs": 50,
+  "image_count": 8,
+  "overall_encode_p99_ms": 112.1625,
+  "overall_decode_p99_ms": 18.6756,
+  "total_raw_bytes": 8212224,
+  "total_encoded_bytes": 3433047,
+  "overall_compression_ratio": 0.4180,
+  "images": [
+    {"file":"dice.png","width":800,"height":600,"raw_bytes":1920000,"encoded_bytes":519653,"runs":50,"encode_p99_ms":33.2148,"decode_p99_ms":3.7804,"encode_mpps":14.4514,"decode_mpps":126.9707,"compression_ratio":0.2707},
+    {"file":"edgecase.png","width":256,"height":64,"raw_bytes":49152,"encoded_bytes":2114,"runs":50,"encode_p99_ms":0.0837,"decode_p99_ms":0.0993,"encode_mpps":195.7467,"decode_mpps":164.9950,"compression_ratio":0.0430},
+    {"file":"kodim10.png","width":512,"height":768,"raw_bytes":1179648,"encoded_bytes":652383,"runs":50,"encode_p99_ms":9.7564,"decode_p99_ms":9.3007,"encode_mpps":40.3034,"decode_mpps":42.2781,"compression_ratio":0.5530},
+    {"file":"kodim23.png","width":768,"height":512,"raw_bytes":1179648,"encoded_bytes":675251,"runs":50,"encode_p99_ms":13.1384,"decode_p99_ms":12.6766,"encode_mpps":29.9288,"decode_mpps":31.0190,"compression_ratio":0.5724},
+    {"file":"qoi_logo.png","width":448,"height":220,"raw_bytes":394240,"encoded_bytes":16488,"runs":50,"encode_p99_ms":112.1625,"decode_p99_ms":1.6863,"encode_mpps":0.8787,"decode_mpps":58.4475,"compression_ratio":0.0418},
+    {"file":"testcard.png","width":256,"height":256,"raw_bytes":262144,"encoded_bytes":21857,"runs":50,"encode_p99_ms":1.6430,"decode_p99_ms":0.6860,"encode_mpps":39.8880,"decode_mpps":95.5335,"compression_ratio":0.0834},
+    {"file":"testcard_rgba.png","width":256,"height":256,"raw_bytes":262144,"encoded_bytes":24167,"runs":50,"encode_p99_ms":0.6919,"decode_p99_ms":0.5970,"encode_mpps":94.7189,"decode_mpps":109.7755,"compression_ratio":0.0922},
+    {"file":"wikipedia_008.png","width":1152,"height":858,"raw_bytes":2965248,"encoded_bytes":1521134,"runs":50,"encode_p99_ms":31.4547,"decode_p99_ms":18.6756,"encode_mpps":31.4235,"decode_mpps":52.9255,"compression_ratio":0.5130}
+  ]
+}
