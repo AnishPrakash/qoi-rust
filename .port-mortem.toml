@@ -1,0 +1,42 @@
+# .port-mortem.toml
+# Submission metadata for the hackathon. Fill in the two hash fields at kickoff.
+
+[port]
+# Track letter
+track = "A"
+
+# Upstream source repository
+source_url = "https://github.com/phoboslab/qoi"
+
+# Git SHA of the upstream repo at hackathon kickoff.
+# Run at kickoff: git ls-remote https://github.com/phoboslab/qoi HEAD
+kickoff_source_hash = 97bacc86a9c4abf5a2d452102dc26546c4c670b9        HEAD
+
+# SHA-256 of the tests/original/ directory at kickoff (proves files are unmodified).
+# Run at kickoff: find tests/original -type f | sort | xargs sha256sum | sha256sum
+kickoff_tests_hash = 04cdda9fb34f0d4a7cd12c3ed98ac297931a23df2dd5ec3d82f115dc0cb438a0 *-
+
+[submission]
+port_url       = "https://github.com/AnishPrakash/qoi-rust"
+target_language = "Rust"
+source_language = "C"
+team_size       = 1  # adjust as needed
+
+[bonuses]
+# Differential Fuzz Survivor (+5): 60s clean fuzz run — log at fuzz/log.txt
+differential_fuzz_survivor = true
+
+# Zero Unsafe (+5): grep -rn 'unsafe' src/ returns nothing
+zero_unsafe = true
+
+# Bug Catcher (+3): set true if you found a latent bug in the C source
+bug_catcher = false
+
+# Decision Log (+3): DECISIONS.md has 13 entries
+decision_log = true
+
+[verification]
+build_command        = "cargo build --release"
+test_command         = "cargo test"
+unsafe_check_command = "grep -rn 'unsafe' src/ || echo 'Zero unsafe blocks confirmed'"
+fuzz_log             = "fuzz/log.txt"
