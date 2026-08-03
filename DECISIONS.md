@@ -336,6 +336,7 @@ failure indicators after both harnesses complete. The initial pattern
 the word `panics` inside the success summary line:
 Done 27966810 iterations in 60.0s — zero panics, zero divergences.
 **Fix:** Anchor each alternative to the start of a line:
+
 ```bash
 grep -qiE '^(thread .* panicked|ROUNDTRIP MISMATCH|error\[)' "$LOG_FILE"
 ```
