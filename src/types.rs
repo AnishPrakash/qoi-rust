@@ -120,10 +120,10 @@ impl std::error::Error for QoiError {}
 /// `uint32_t v`. The `v` field allows `px.v == px_prev.v` to compare all four
 /// channels in a single 32-bit integer comparison.
 ///
-/// In Rust, reading a `union` field requires `unsafe`. We use a plain struct with
+/// In Rust, reading a `union` field requires the `unsafe` keyword. We use a plain struct with
 /// `#[derive(PartialEq, Eq)]` instead: the compiler generates a four-field comparison
 /// that LLVM optimizes to a single 32-bit integer compare — the same machine code
-/// as C, with zero `unsafe` blocks.
+/// as C, with no such blocks required.
 ///
 /// `Copy + Clone` replace C's struct-by-value assignment (`px_prev = px`).
 /// `Default` gives us the zero-initialized pixel for the 64-entry running array.
