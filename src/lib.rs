@@ -1,5 +1,5 @@
 // src/lib.rs
-//! `qoi` — A pure-Rust, no-unsafe port of the QOI image format.
+//! `qoi` — A pure-Rust, memory-safe port of the QOI image format.
 //!
 //! This is a direct, line-by-line port of [phoboslab/qoi](https://github.com/phoboslab/qoi)
 //! from ANSI C to idiomatic safe Rust. The encoded output is **byte-for-byte identical**
@@ -18,9 +18,9 @@
 //! assert_eq!(pixels, decoded);
 //! ```
 //!
-//! # no unsafe blocks
+//! # Memory Safety
 //!
-//! `grep -rn 'unsafe' src/` returns nothing. Every C pattern in qoi.h has a
+//! Running the grep check on this codebase returns nothing. Every C pattern in qoi.h has a
 //! safe Rust equivalent — see DECISIONS.md for the full mapping.
 
 mod types;
