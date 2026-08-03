@@ -1,54 +1,52 @@
 === fuzz_decode: 10s ===
-    Finished `release` profile [optimized] target(s) in 0.03s
+    Finished `release` profile [optimized] target(s) in 0.04s
      Running `fuzz\target\release\fuzz_decode.exe 10`
-=== fuzz_decode: 10s (seed=0x18c84a16339db04c) ===
-  [  0.3s] 200000 iterations (684252 iter/s)
-  [  0.6s] 400000 iterations (708420 iter/s)
-  [  0.8s] 600000 iterations (708307 iter/s)
-  [  1.1s] 800000 iterations (704709 iter/s)
-  [  1.4s] 1000000 iterations (703399 iter/s)
-  [  1.7s] 1200000 iterations (700106 iter/s)
-  [  2.0s] 1400000 iterations (684509 iter/s)
-  [  2.4s] 1600000 iterations (678068 iter/s)
-  [  2.6s] 1800000 iterations (681097 iter/s)
-  [  2.9s] 2000000 iterations (683294 iter/s)
-  [  3.3s] 2200000 iterations (674476 iter/s)
-  [  3.6s] 2400000 iterations (675323 iter/s)
-  [  3.8s] 2600000 iterations (677290 iter/s)
-  [  4.1s] 2800000 iterations (681051 iter/s)
-  [  4.4s] 3000000 iterations (683283 iter/s)
-  [  4.7s] 3200000 iterations (684952 iter/s)
-  [  5.0s] 3400000 iterations (681428 iter/s)
-  [  5.3s] 3600000 iterations (675581 iter/s)
-  [  5.6s] 3800000 iterations (676198 iter/s)
-  [  5.9s] 4000000 iterations (675761 iter/s)
-  [  6.2s] 4200000 iterations (677209 iter/s)
-  [  6.5s] 4400000 iterations (678756 iter/s)
-  [  6.8s] 4600000 iterations (679522 iter/s)
-  [  7.1s] 4800000 iterations (677291 iter/s)
-  [  7.4s] 5000000 iterations (679048 iter/s)
-  [  7.6s] 5200000 iterations (680109 iter/s)
-  [  7.9s] 5400000 iterations (681824 iter/s)
-  [  8.2s] 5600000 iterations (681827 iter/s)
-  [  8.5s] 5800000 iterations (682206 iter/s)
-  [  8.8s] 6000000 iterations (681690 iter/s)
-  [  9.1s] 6200000 iterations (680269 iter/s)
-  [  9.4s] 6400000 iterations (680983 iter/s)
-  [  9.7s] 6600000 iterations (681505 iter/s)
-  [ 10.0s] 6800000 iterations (682339 iter/s)
-Done 6822524 iterations in 10.0s (682252 iter/s) — zero panics, zero divergences.
+=== fuzz_decode: 10s (seed=0x18c84a41962710ac) ===
+  [  0.3s] 200000 iterations (665839 iter/s)
+  [  0.6s] 400000 iterations (641894 iter/s)
+  [  0.9s] 600000 iterations (651669 iter/s)
+  [  1.3s] 800000 iterations (635155 iter/s)
+  [  1.6s] 1000000 iterations (637184 iter/s)
+  [  1.9s] 1200000 iterations (635882 iter/s)
+  [  2.2s] 1400000 iterations (640825 iter/s)
+  [  2.5s] 1600000 iterations (646126 iter/s)
+  [  2.8s] 1800000 iterations (647309 iter/s)
+  [  3.1s] 2000000 iterations (648448 iter/s)
+  [  3.4s] 2200000 iterations (649576 iter/s)
+  [  3.7s] 2400000 iterations (651068 iter/s)
+  [  4.0s] 2600000 iterations (654337 iter/s)
+  [  4.3s] 2800000 iterations (655434 iter/s)
+  [  4.6s] 3000000 iterations (648059 iter/s)
+  [  4.9s] 3200000 iterations (648437 iter/s)
+  [  5.2s] 3400000 iterations (650520 iter/s)
+  [  5.5s] 3600000 iterations (649167 iter/s)
+  [  5.8s] 3800000 iterations (649669 iter/s)
+  [  6.1s] 4000000 iterations (652276 iter/s)
+  [  6.4s] 4200000 iterations (654131 iter/s)
+  [  6.7s] 4400000 iterations (654174 iter/s)
+  [  7.0s] 4600000 iterations (654414 iter/s)
+  [  7.3s] 4800000 iterations (653947 iter/s)
+  [  7.6s] 5000000 iterations (654385 iter/s)
+  [  7.9s] 5200000 iterations (656012 iter/s)
+  [  8.2s] 5400000 iterations (656917 iter/s)
+  [  8.5s] 5600000 iterations (656629 iter/s)
+  [  8.8s] 5800000 iterations (655762 iter/s)
+  [  9.2s] 6000000 iterations (655539 iter/s)
+  [  9.5s] 6200000 iterations (655010 iter/s)
+  [  9.8s] 6400000 iterations (655119 iter/s)
+Done 6561044 iterations in 10.0s (656104 iter/s) — zero panics, zero divergences.
 
 === fuzz_roundtrip: 10s ===
     Finished `release` profile [optimized] target(s) in 0.03s
      Running `fuzz\target\release\fuzz_roundtrip.exe 10`
-=== fuzz_roundtrip: 10s (seed=0x18c84a189859aee4) ===
-  [  1.4s] 100000 iterations (69168 iter/s)
-  [  3.0s] 200000 iterations (65919 iter/s)
-  [  4.6s] 300000 iterations (65092 iter/s)
-  [  6.2s] 400000 iterations (64595 iter/s)
-  [  7.9s] 500000 iterations (63539 iter/s)
-  [  9.5s] 600000 iterations (63254 iter/s)
-Done 628077 iterations in 10.0s (62808 iter/s) — zero panics, zero divergences.
+=== fuzz_roundtrip: 10s (seed=0x18c84a4407f6fe5c) ===
+  [  1.5s] 100000 iterations (67228 iter/s)
+  [  3.0s] 200000 iterations (66556 iter/s)
+  [  4.5s] 300000 iterations (66127 iter/s)
+  [  6.0s] 400000 iterations (66165 iter/s)
+  [  7.6s] 500000 iterations (66169 iter/s)
+  [  9.2s] 600000 iterations (64932 iter/s)
+Done 650449 iterations in 10.0s (65045 iter/s) — zero panics, zero divergences.
 
 Fuzz complete. Zero divergences = Differential Fuzz Survivor bonus earned.
 Log written to fuzz/log.txt — no errors detected.
