@@ -1,0 +1,33 @@
+[package]
+name = "qoi"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust, zero-unsafe port of phoboslab/qoi — the Quite OK Image Format"
+license = "MIT"
+authors = ["Anish <anish1.prakash@gmail.com>"]
+
+[lib]
+name = "qoi"
+path = "src/lib.rs"
+
+[[bin]]
+name = "qoiconv"
+path = "src/bin/qoiconv.rs"
+
+[[bin]]
+name = "qoibench"
+path = "src/bin/qoibench.rs"
+
+# The `png` crate is used ONLY in bin targets (qoiconv, qoibench).
+# The core codec library (encode/decode/io) has ZERO external dependencies.
+[dependencies]
+png = "0.17"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.bench]
+inherits = "release"
